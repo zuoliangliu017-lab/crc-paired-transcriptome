@@ -1,3 +1,5 @@
+**Archived version:** https://doi.org/10.5281/zenodo.24866418
+
 # CRC paired transcriptome — reproducibility package
 
 ## Verification status

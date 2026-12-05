@@ -7,3 +7,4 @@
 "renv/library/" 
 ".Rproj.user/" 
 "renv/staging/" 
+"outputs/tables/deseq_objects.rds" 

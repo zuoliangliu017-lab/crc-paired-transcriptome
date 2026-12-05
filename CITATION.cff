@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the archived version."
+title: "CRC paired transcriptome — reproducible Figures 2–8"
+authors:
+  - family-names: "Liu"
+    given-names: "Zuoliang"
+version: 1.0.0
+doi: 10.5281/zenodo.24866418
+date-released: 2026-12-05
