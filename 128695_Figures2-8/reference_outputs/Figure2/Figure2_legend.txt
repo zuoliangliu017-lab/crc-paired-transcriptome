@@ -1,0 +1,6 @@
+Figure 2 Paired transcriptomic analysis of colorectal tumors and matched adjacent non-tumor tissues.
+A, Principal component analysis of variance-stabilized counts from 30 patients (60 samples). Blue circles represent adjacent non-tumor tissues and orange triangles represent tumors. PC1 and PC2 explained 41.61% and 11.31% of the variance, respectively.
+B, Pairwise Pearson correlations (r) between samples based on variance-stabilized counts. Darker blue indicates a higher correlation. Rows and columns follow complete-linkage clustering using Euclidean distances between correlation profiles. Blue and orange annotation bars indicate adjacent and tumor tissues, respectively. 
+C, Paired DESeq2 analysis accounting for patient identity identified 5,299 differentially expressed genes (DEGs). Of these, 3,448 were downregulated and 1,851 were upregulated in tumors relative to matched adjacent tissues.
+D, Each point represents a gene with a finite log2 fold change and an available Benjamini-Hochberg (BH)-adjusted Wald P value. Dashed lines mark the thresholds. DEGs met both criteria (absolute log2 fold change > 1 and adjusted P < 0.05). In C and D, blue indicates downregulation and orange indicates upregulation. Gray points in D failed one or both criteria. Leader lines identify selected genes.
+PC, principal component.

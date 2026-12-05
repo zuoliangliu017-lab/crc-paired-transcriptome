@@ -1,0 +1,123 @@
+Package	Version	Source	Observed_in
+abind	1.4-8	CRAN	Figure2
+AnnotationDbi	1.72.0	Bioconductor 3.22	Figure4
+askpass	1.2.1	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+Biobase	2.70.0	Bioconductor 3.22	Figure2,Figure4
+BiocGenerics	0.56.0	Bioconductor 3.22	Figure2,Figure4
+BiocParallel	1.44.0	Bioconductor 3.22	Figure2,Figure4
+Biostrings	2.78.0	Bioconductor 3.22	Figure4
+bit	4.6.0	CRAN	Figure4
+bit64	4.8.2	CRAN	Figure4
+blob	1.3.0	CRAN	Figure4
+cachem	1.1.0	CRAN	Figure4,Figure5
+cellranger	1.1.0	CRAN	Figure7
+cli	3.6.6	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+codetools	0.2-20	CRAN	Figure2,Figure4
+compiler	4.5.1	R distribution	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+cowplot	1.2.0	CRAN	Figure4
+crayon	1.5.3	CRAN	Figure4
+data.table	1.18.4	CRAN	Figure4
+DBI	1.3.0	CRAN	Figure4
+DelayedArray	0.36.1	Bioconductor 3.22	Figure2
+DESeq2	1.50.2	Bioconductor 3.22	Figure2
+digest	0.6.39	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+DOSE	4.4.0	Bioconductor 3.22	Figure4
+dplyr	1.2.1	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+farver	2.1.2	CRAN	Figure2,Figure3,Figure4,Figure5,Figure7
+fastmap	1.2.0	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+fastmatch	1.1-8	CRAN	Figure4
+fgsea	1.36.2	Bioconductor 3.22	Figure4
+fontBitstreamVera	0.1.1	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+fontLiberation	0.1.0	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+fontquiver	0.2.1	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+fs	2.1.0	CRAN	Figure4
+gdtools	0.5.1	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+generics	0.1.4	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+GenomicRanges	1.62.1	Bioconductor 3.22	Figure2
+ggforce	0.5.0	CRAN	Figure5
+ggplot2	4.0.3	CRAN	Figure2,Figure3,Figure4,Figure5,Figure7
+ggraph	2.2.2	CRAN	Figure5
+ggrepel	0.9.8	CRAN	Figure2,Figure5
+glue	1.8.1	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+GO.db	3.22.0	Bioconductor 3.22	Figure4
+GOSemSim	2.36.0	Bioconductor 3.22	Figure4
+graphlayouts	1.2.3	CRAN	Figure5
+grid	4.5.1	R distribution	Figure2
+gridExtra	2.3.1	CRAN	Figure5
+gtable	0.3.6	CRAN	Figure2,Figure3,Figure4,Figure5,Figure7
+htmltools	0.5.9	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+httr	1.4.8	CRAN	Figure4
+igraph	2.3.2	CRAN	Figure5
+IRanges	2.44.0	Bioconductor 3.22	Figure2,Figure4
+KEGGREST	1.50.0	Bioconductor 3.22	Figure4
+labeling	0.4.3	CRAN	Figure2,Figure3,Figure4,Figure5
+lattice	0.22-7	CRAN	Figure2,Figure4,Figure8
+lifecycle	1.0.5	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+locfit	1.5-9.12	CRAN	Figure2
+magrittr	2.0.5	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+MASS	7.3-65	CRAN	Figure5
+mathjaxr	2.0-0	CRAN	Figure8
+Matrix	1.7-3	CRAN	Figure2,Figure4,Figure8
+MatrixGenerics	1.22.0	Bioconductor 3.22	Figure2
+matrixStats	1.5.0	CRAN	Figure2
+memoise	2.0.1	CRAN	Figure4,Figure5
+metadat	1.6-0	CRAN	Figure8
+metafor	5.0-1	CRAN	Figure8
+nlme	3.1-168	CRAN	Figure8
+numDeriv	2016.8-1.1	CRAN	Figure8
+officer	0.7.6	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+openssl	2.4.2	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+openxlsx	4.2.8.1	CRAN	Figure5
+otel	0.2.0	CRAN	Figure4
+parallel	4.5.1	R distribution	Figure2,Figure4
+patchwork	1.3.2	CRAN	Figure4
+pheatmap	1.0.13	CRAN	Figure2
+pillar	1.11.1	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+pkgconfig	2.0.3	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+plyr	1.8.9	CRAN	Figure4
+png	0.1-9	CRAN	Figure4
+polyclip	1.10-7	CRAN	Figure5
+purrr	1.2.2	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+qvalue	2.42.0	Bioconductor 3.22	Figure4
+R	4.5.1	R distribution	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+R.methodsS3	1.8.2	CRAN	Figure4
+R.oo	1.27.1	CRAN	Figure4
+R.utils	2.13.0	CRAN	Figure4
+R6	2.6.1	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+ragg	1.5.2	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+rappdirs	0.3.4	CRAN	Figure4
+RColorBrewer	1.1-3	CRAN	Figure2,Figure3,Figure4,Figure5,Figure7
+Rcpp	1.1.1-1.1	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+readxl	1.5.0	CRAN	Figure7
+reshape2	1.4.5	CRAN	Figure4
+rlang	1.2.0	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+RSQLite	3.53.1	CRAN	Figure4
+rvg	0.4.2	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+S4Arrays	1.10.1	Bioconductor 3.22	Figure2
+S4Vectors	0.48.1	Bioconductor 3.22	Figure2,Figure4
+S7	0.2.2	CRAN	Figure2,Figure3,Figure4,Figure5,Figure7
+scales	1.4.0	CRAN	Figure2,Figure3,Figure4,Figure5,Figure7
+Seqinfo	1.0.0	Bioconductor 3.22	Figure2,Figure4
+SparseArray	1.10.10	Bioconductor 3.22	Figure2
+splines	4.5.1	R distribution	Figure4
+stats4	4.5.1	R distribution	Figure4
+stringi	1.8.7	CRAN	Figure4,Figure5
+stringr	1.6.0	CRAN	Figure4,Figure5
+SummarizedExperiment	1.40.0	Bioconductor 3.22	Figure2
+systemfonts	1.3.2	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+textshaping	1.0.5	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+tibble	3.3.1	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+tidygraph	1.3.1	CRAN	Figure5
+tidyr	1.3.2	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+tidyselect	1.2.1	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+tools	4.5.1	R distribution	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+tweenr	2.0.3	CRAN	Figure5
+uuid	1.2-2	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+vctrs	0.7.3	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+viridis	0.6.5	CRAN	Figure5
+viridisLite	0.4.3	CRAN	Figure5
+withr	3.0.2	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+xml2	1.5.2	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8
+XVector	0.50.0	Bioconductor 3.22	Figure2,Figure4
+yulab.utils	0.2.4	CRAN	Figure4
+zip	3.0.0	CRAN	Figure2,Figure3,Figure4,Figure5,Figure6,Figure7,Figure8

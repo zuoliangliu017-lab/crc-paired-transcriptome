@@ -1,0 +1,3 @@
+"Panel","Gene_set","ID","NES","Nominal_P","BH_adjusted_P","qvalue","Genes_in_ranked_list","Hits"
+"E","DNA replication","GO:0006260",2.98882420695031,1e-10,3.50172413793103e-09,2.42528735632184e-09,19482,276
+"F","Calcium signaling pathway","hsa04020",-2.34644516567064,1e-10,2.36e-09,1.44561403508772e-09,19482,226

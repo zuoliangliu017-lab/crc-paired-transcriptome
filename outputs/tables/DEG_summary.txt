@@ -1,0 +1,13 @@
+DESeq2_version: 1.50.2
+R_version: R version 4.5.1 (2025-06-13 ucrt)
+design: ~ patient_id + tissue_type
+contrast: tissue_type T vs H
+filter: counts >= 10 in at least 10 samples
+genes_before_filter: 30197
+genes_after_filter: 18474
+padj_cutoff: 0.05
+lfc_cutoff: 1
+shrinkage: none (unshrunken MLE)
+DEG_total: 5299
+DEG_up: 1851
+DEG_down: 3448

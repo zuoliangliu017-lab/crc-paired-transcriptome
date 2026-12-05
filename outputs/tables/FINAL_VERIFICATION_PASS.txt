@@ -1,0 +1,6 @@
+=== FINAL VALIDATION ===
+Official verify_results.R output:
+Figure 2-8 numerical checks passed: G:/crc-paired-rnaseq/128695_Figures2-8/results
+Date: 2026-12-05
+R: R version 4.5.1 (2025-06-13 ucrt)
+DESeq2: 1.50.2

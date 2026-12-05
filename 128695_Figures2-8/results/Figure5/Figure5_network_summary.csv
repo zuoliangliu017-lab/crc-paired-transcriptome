@@ -1,0 +1,7 @@
+"Network","Nodes","Edges","TFs","Targets"
+"PPI source",3134,17709,,
+"DNA replication and mitosis",18,152,,
+"RNA processing and ribosome biogenesis",18,134,,
+"TF source",2719,7102,105,2712
+"Displayed TF-target associations",10,18,6,4
+"PPI largest connected component",3022,17631,,

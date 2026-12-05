@@ -1,0 +1,27 @@
+Three-way validation: manuscript vs archive vs independent rerun
+==================================================================
+
+--- Input file identity ---
+Archive raw_counts.xls  SHA-256: 698926a513e4af67d5aab72cad82cba353c23d2954092ab027b2da51c2b21188
+Local counts_anno.xls   SHA-256: 698926a513e4af67d5aab72cad82cba353c23d2954092ab027b2da51c2b21188
+Conclusion: byte-identical input file
+
+--- Matrix content ---
+Genes: 30,197 (identical sets)
+Samples: 60 paired (T/H), identical sets
+Max absolute count difference across all genes/samples: 0
+
+--- DEG results ---
+Item                 Paper      Archive    YourRun   
+Filtered genes       18474      18474      18474     
+Upregulated          1851       1851       1851      
+Downregulated        3448       3448       3448      
+Total DEGs           5299       5299       5299      
+
+--- Environment ---
+DESeq2 in paper/archive: 1.50.1
+DESeq2 in rerun       : 1.50.2
+Result: identical DESeq2 output despite patch-version difference
+
+Date: 2026-12-05
+R: R version 4.5.1 (2025-06-13 ucrt)

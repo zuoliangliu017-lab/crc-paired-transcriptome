@@ -1,0 +1,11 @@
+=== run_figure.R all ===
+Figure2: 18474 filtered / Up 1851 / Down 3448
+Figure3: GSE44076 rho=0.688, GSE50760 rho=0.665
+Figure4: GSEA GO/KEGG, enrichment GO/KEGG/Reactome/WikiPathways
+Figure5: PPI 3134 nodes / 17709 edges; TF 2719 nodes / 7102 edges
+Figure6: WGCNA modules saved
+Figure7: 61 shared genes, 6 candidate hubs
+Figure8: 4 survival genes (UTP18, CDC20, UTP15, WDR43)
+
+=== verify_results.R ===
+Figure 2-8 numerical checks passed: G:/crc-paired-rnaseq/128695_Figures2-8/results

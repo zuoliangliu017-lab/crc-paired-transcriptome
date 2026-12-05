@@ -1,0 +1,11 @@
+Reproducibility check: paired DEG analysis
+Paper vs this run
+genes_after_filter: 18474 vs 18474  MATCH
+DEG_total:          5299  vs 5299   MATCH
+DEG_up:             1851  vs 1851   MATCH
+DEG_down:           3448  vs 3448   MATCH
+Date: 2026-12-05
+R: R version 4.5.1 (2025-06-13 ucrt)
+DESeq2 paper: 1.50.1
+DESeq2 rerun: 1.50.2
+Note: rerun used DESeq2 1.50.2 (patch release); DEG counts identical to the paper.

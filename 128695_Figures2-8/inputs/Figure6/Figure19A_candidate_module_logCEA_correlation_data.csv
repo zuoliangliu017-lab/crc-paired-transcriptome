@@ -1,0 +1,7 @@
+"Method","Candidate_module","Module_size","Pearson_r","P_value","FDR","Label"
+"Variance-based network","greenyellow",137,-0.468,0.00914,0.16,"r = -0.468
+P = 9.14e-03
+FDR = 0.160"
+"MAD-based network","red",279,-0.567,0.00108,0.0173,"r = -0.567
+P = 1.08e-03
+FDR = 0.017"

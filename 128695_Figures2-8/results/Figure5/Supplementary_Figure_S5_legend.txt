@@ -1,0 +1,1 @@
+Supplementary Figure S5. Largest connected component of the STRING protein-protein interaction network. The component includes 3,022 proteins and 17,631 database associations. Node size reflects degree. Node color shows the tumor versus matched adjacent non-tumor log2 fold change. The 20 highest-degree proteins are labeled.
